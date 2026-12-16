@@ -1,0 +1,26 @@
+; FLAC3D Mohr-Coulomb property commands (SI units). Verify syntax against your FLAC3D version.
+; Zone groups must already exist in the model. Base (P50) case only.
+
+; CG1 | Undisturbed | GSI=74.0 D=0 sig3max=5.000 MPa
+; sigma3max basis: user override: sigma3max = 5 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'CG1_Undisturbed'
+zone property density 2600 bulk 2.3716e+10 shear 1.4229e+10 ...
+    cohesion 4.0143e+06 friction 57.00 dilation 7.13 tension 7.1047e+05 range group 'CG1_Undisturbed'
+
+; CG2 | Undisturbed | GSI=65.0 D=0 sig3max=5.000 MPa
+; sigma3max basis: user override: sigma3max = 5 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'CG2_Undisturbed'
+zone property density 2600 bulk 2.7290e+10 shear 1.6374e+10 ...
+    cohesion 3.7181e+06 friction 56.47 dilation 7.06 tension 6.0913e+05 range group 'CG2_Undisturbed'
+
+; FS1 | Undisturbed | GSI=65.0 D=0 sig3max=5.000 MPa
+; sigma3max basis: user override: sigma3max = 5 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'FS1_Undisturbed'
+zone property density 2400 bulk 1.4593e+10 shear 8.7556e+09 ...
+    cohesion 3.2395e+06 friction 54.81 dilation 6.85 tension 4.7376e+05 range group 'FS1_Undisturbed'
+
+; M1 | Undisturbed | GSI=54.0 D=0 sig3max=5.000 MPa
+; sigma3max basis: user override: sigma3max = 5 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'M1_Undisturbed'
+zone property density 2600 bulk 4.9526e+09 shear 2.9715e+09 ...
+    cohesion 1.4531e+06 friction 38.02 dilation 4.75 tension 1.6625e+05 range group 'M1_Undisturbed'
