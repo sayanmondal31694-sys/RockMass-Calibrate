@@ -1,0 +1,14 @@
+; FLAC3D Mohr-Coulomb property commands (SI units). Verify syntax against your FLAC3D version.
+; Zone groups must already exist in the model. Base (P50) case only.
+
+; CH | Undisturbed | GSI=60.0 D=0 sig3max=5.000 MPa
+; sigma3max basis: user override: sigma3max = 5 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'CH_Undisturbed'
+zone property density 2400 bulk 1.0296e+10 shear 6.1776e+09 ...
+    cohesion 2.6360e+06 friction 52.56 dilation 6.57 tension 2.7854e+05 range group 'CH_Undisturbed'
+
+; CM | Undisturbed | GSI=46.0 D=0 sig3max=5.000 MPa
+; sigma3max basis: user override: sigma3max = 5 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'CM_Undisturbed'
+zone property density 2400 bulk 4.7281e+09 shear 2.8368e+09 ...
+    cohesion 1.9919e+06 friction 48.77 dilation 6.10 tension 9.6933e+04 range group 'CM_Undisturbed'
