@@ -1,0 +1,61 @@
+RS2 material property blocks (generated; check your project's stress units: MPa values and kPa values are both shown)
+
+==============================================================================
+Sandstone | Damaged | Base (P50)
+==============================================================================
+Unit weight            : 25.00 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 30.000 MPa  (30000.0 kPa)
+  GSI                  : 20.0
+  mi                   : 15.000
+  Disturbance D        : 0.9
+  (derived) mb / s / a : 0.08318 / 3.056e-06 / 0.54372
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 0.0740 MPa  (74.0 kPa)
+  Friction angle phi'  : 22.66 deg
+  Tensile strength     : 0.0011 MPa
+  Dilation angle       : 0.00 deg
+  sigma3max            : 0.628 MPa  <- slope (Hoek 2002): 0.72 x sigcm x (sigcm/(gamma*H))^-0.91; H=35 m, gamma*H=0.875 MPa, sigcm=0.849 MPa -> 0.628 MPa
+-- Elastic --
+  Young's modulus Erm  : 199.8 MPa  (0.200 GPa)
+  Poisson's ratio      : 0.250
+
+==============================================================================
+Sandstone | Damaged | Conservative (P25)
+==============================================================================
+Unit weight            : 25.00 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 30.000 MPa  (30000.0 kPa)
+  GSI                  : 17.5
+  mi                   : 15.000
+  Disturbance D        : 0.9
+  (derived) mb / s / a : 0.07072 / 2.055e-06 / 0.55169
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 0.0643 MPa  (64.3 kPa)
+  Friction angle phi'  : 20.82 deg
+  Tensile strength     : 0.0009 MPa
+  Dilation angle       : 0.00 deg
+  sigma3max            : 0.620 MPa  <- slope (Hoek 2002): 0.72 x sigcm x (sigcm/(gamma*H))^-0.91; H=35 m, gamma*H=0.875 MPa, sigcm=0.734 MPa -> 0.620 MPa
+-- Elastic --
+  Young's modulus Erm  : 192.7 MPa  (0.193 GPa)
+  Poisson's ratio      : 0.250
+
+==============================================================================
+Sandstone | Damaged | Worst (P10)
+==============================================================================
+Unit weight            : 25.00 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 30.000 MPa  (30000.0 kPa)
+  GSI                  : 15.0
+  mi                   : 15.000
+  Disturbance D        : 0.9
+  (derived) mb / s / a : 0.06012 / 1.382e-06 / 0.56110
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 0.0549 MPa  (54.9 kPa)
+  Friction angle phi'  : 18.92 deg
+  Tensile strength     : 0.0007 MPa
+  Dilation angle       : 0.00 deg
+  sigma3max            : 0.611 MPa  <- slope (Hoek 2002): 0.72 x sigcm x (sigcm/(gamma*H))^-0.91; H=35 m, gamma*H=0.875 MPa, sigcm=0.625 MPa -> 0.611 MPa
+-- Elastic --
+  Young's modulus Erm  : 187.1 MPa  (0.187 GPa)
+  Poisson's ratio      : 0.250

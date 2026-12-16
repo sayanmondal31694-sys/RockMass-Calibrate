@@ -1,0 +1,8 @@
+; FLAC3D Mohr-Coulomb property commands (SI units). Verify syntax against your FLAC3D version.
+; Zone groups must already exist in the model. Base (P50) case only.
+
+; Sandstone | Damaged | GSI=20.0 D=0.9 sig3max=0.628 MPa
+; sigma3max basis: slope (Hoek 2002): 0.72 x sigcm x (sigcm/(gamma*H))^-0.91; H=35 m, gamma*H=0.875 MPa, sigcm=0.849 MPa -> 0.628 MPa
+zone cmodel assign mohr-coulomb range group 'Sandstone_Damaged'
+zone property density 2548 bulk 1.3318e+08 shear 7.9909e+07 ...
+    cohesion 7.3953e+04 friction 22.66 dilation 0.00 tension 1.1022e+03 range group 'Sandstone_Damaged'
