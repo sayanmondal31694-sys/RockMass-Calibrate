@@ -1,0 +1,301 @@
+RS2 material property blocks (generated; check your project's stress units: MPa values and kPa values are both shown)
+
+==============================================================================
+Theta0 | Undisturbed | Base (P50)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 173.942 MPa  (173941.8 kPa)
+  GSI                  : 100.0
+  mi                   : 3.694
+  Disturbance D        : 0
+  (derived) mb / s / a : 3.69365 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 46.4291 MPa  (46429.1 kPa)
+  Friction angle phi'  : 31.38 deg
+  Tensile strength     : 47.0921 MPa
+  Dilation angle       : 7.85 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 34591.1 MPa  (34.591 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta0 | Undisturbed | Conservative (P25)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 173.942 MPa  (173941.8 kPa)
+  GSI                  : 100.0
+  mi                   : 3.694
+  Disturbance D        : 0
+  (derived) mb / s / a : 3.69365 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 46.4291 MPa  (46429.1 kPa)
+  Friction angle phi'  : 31.38 deg
+  Tensile strength     : 47.0921 MPa
+  Dilation angle       : 7.85 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 34591.1 MPa  (34.591 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta0 | Undisturbed | Worst (P10)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 173.942 MPa  (173941.8 kPa)
+  GSI                  : 100.0
+  mi                   : 3.694
+  Disturbance D        : 0
+  (derived) mb / s / a : 3.69365 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 46.4291 MPa  (46429.1 kPa)
+  Friction angle phi'  : 31.38 deg
+  Tensile strength     : 47.0921 MPa
+  Dilation angle       : 7.85 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 34591.1 MPa  (34.591 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta30 | Undisturbed | Base (P50)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 117.069 MPa  (117069.1 kPa)
+  GSI                  : 100.0
+  mi                   : 3.719
+  Disturbance D        : 0
+  (derived) mb / s / a : 3.71857 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 31.6580 MPa  (31658.0 kPa)
+  Friction angle phi'  : 29.79 deg
+  Tensile strength     : 31.4823 MPa
+  Dilation angle       : 7.45 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 23281.0 MPa  (23.281 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta30 | Undisturbed | Conservative (P25)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 117.069 MPa  (117069.1 kPa)
+  GSI                  : 100.0
+  mi                   : 3.719
+  Disturbance D        : 0
+  (derived) mb / s / a : 3.71857 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 31.6580 MPa  (31658.0 kPa)
+  Friction angle phi'  : 29.79 deg
+  Tensile strength     : 31.4823 MPa
+  Dilation angle       : 7.45 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 23281.0 MPa  (23.281 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta30 | Undisturbed | Worst (P10)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 117.069 MPa  (117069.1 kPa)
+  GSI                  : 100.0
+  mi                   : 3.719
+  Disturbance D        : 0
+  (derived) mb / s / a : 3.71857 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 31.6580 MPa  (31658.0 kPa)
+  Friction angle phi'  : 29.79 deg
+  Tensile strength     : 31.4823 MPa
+  Dilation angle       : 7.45 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 23281.0 MPa  (23.281 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta45 | Undisturbed | Base (P50)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 110.610 MPa  (110610.3 kPa)
+  GSI                  : 100.0
+  mi                   : 1.955
+  Disturbance D        : 0
+  (derived) mb / s / a : 1.95465 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 35.8477 MPa  (35847.7 kPa)
+  Friction angle phi'  : 21.99 deg
+  Tensile strength     : 56.5883 MPa
+  Dilation angle       : 5.50 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 21996.6 MPa  (21.997 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta45 | Undisturbed | Conservative (P25)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 110.610 MPa  (110610.3 kPa)
+  GSI                  : 100.0
+  mi                   : 1.955
+  Disturbance D        : 0
+  (derived) mb / s / a : 1.95465 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 35.8477 MPa  (35847.7 kPa)
+  Friction angle phi'  : 21.99 deg
+  Tensile strength     : 56.5883 MPa
+  Dilation angle       : 5.50 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 21996.6 MPa  (21.997 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta45 | Undisturbed | Worst (P10)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 110.610 MPa  (110610.3 kPa)
+  GSI                  : 100.0
+  mi                   : 1.955
+  Disturbance D        : 0
+  (derived) mb / s / a : 1.95465 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 35.8477 MPa  (35847.7 kPa)
+  Friction angle phi'  : 21.99 deg
+  Tensile strength     : 56.5883 MPa
+  Dilation angle       : 5.50 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 21996.6 MPa  (21.997 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta60 | Undisturbed | Base (P50)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 61.361 MPa  (61361.5 kPa)
+  GSI                  : 100.0
+  mi                   : 1.860
+  Disturbance D        : 0
+  (derived) mb / s / a : 1.85958 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 20.2724 MPa  (20272.4 kPa)
+  Friction angle phi'  : 19.47 deg
+  Tensile strength     : 32.9975 MPa
+  Dilation angle       : 4.87 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 12202.7 MPa  (12.203 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta60 | Undisturbed | Conservative (P25)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 61.361 MPa  (61361.5 kPa)
+  GSI                  : 100.0
+  mi                   : 1.860
+  Disturbance D        : 0
+  (derived) mb / s / a : 1.85958 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 20.2724 MPa  (20272.4 kPa)
+  Friction angle phi'  : 19.47 deg
+  Tensile strength     : 32.9975 MPa
+  Dilation angle       : 4.87 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 12202.7 MPa  (12.203 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta60 | Undisturbed | Worst (P10)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 61.361 MPa  (61361.5 kPa)
+  GSI                  : 100.0
+  mi                   : 1.860
+  Disturbance D        : 0
+  (derived) mb / s / a : 1.85958 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 20.2724 MPa  (20272.4 kPa)
+  Friction angle phi'  : 19.47 deg
+  Tensile strength     : 32.9975 MPa
+  Dilation angle       : 4.87 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 12202.7 MPa  (12.203 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta90 | Undisturbed | Base (P50)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 136.257 MPa  (136257.1 kPa)
+  GSI                  : 100.0
+  mi                   : 7.462
+  Disturbance D        : 0
+  (derived) mb / s / a : 7.46238 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 30.2164 MPa  (30216.4 kPa)
+  Friction angle phi'  : 38.73 deg
+  Tensile strength     : 18.2592 MPa
+  Dilation angle       : 9.68 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 27096.9 MPa  (27.097 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta90 | Undisturbed | Conservative (P25)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 136.257 MPa  (136257.1 kPa)
+  GSI                  : 100.0
+  mi                   : 7.462
+  Disturbance D        : 0
+  (derived) mb / s / a : 7.46238 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 30.2164 MPa  (30216.4 kPa)
+  Friction angle phi'  : 38.73 deg
+  Tensile strength     : 18.2592 MPa
+  Dilation angle       : 9.68 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 27096.9 MPa  (27.097 GPa)
+  Poisson's ratio      : 0.300
+
+==============================================================================
+Theta90 | Undisturbed | Worst (P10)
+==============================================================================
+Unit weight            : 24.03 kN/m3
+-- Option A: Generalized Hoek-Brown --
+  Intact UCS (sigci)   : 136.257 MPa  (136257.1 kPa)
+  GSI                  : 100.0
+  mi                   : 7.462
+  Disturbance D        : 0
+  (derived) mb / s / a : 7.46238 / 1.000e+00 / 0.50000
+-- Option B: equivalent Mohr-Coulomb (valid for the sigma3max below only) --
+  Cohesion c'          : 30.2164 MPa  (30216.4 kPa)
+  Friction angle phi'  : 38.73 deg
+  Tensile strength     : 18.2592 MPa
+  Dilation angle       : 9.68 deg
+  sigma3max            : 40.000 MPa  <- user override: sigma3max = 40 MPa (all derivations bypassed)
+-- Elastic --
+  Young's modulus Erm  : 27096.9 MPa  (27.097 GPa)
+  Poisson's ratio      : 0.300

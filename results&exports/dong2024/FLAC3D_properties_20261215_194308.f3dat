@@ -1,0 +1,32 @@
+; FLAC3D Mohr-Coulomb property commands (SI units). Verify syntax against your FLAC3D version.
+; Zone groups must already exist in the model. Base (P50) case only.
+
+; Theta0 | Undisturbed | GSI=100.0 D=0 sig3max=40.000 MPa
+; sigma3max basis: user override: sigma3max = 40 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'Theta0_Undisturbed'
+zone property density 2450 bulk 2.8826e+10 shear 1.3304e+10 ...
+    cohesion 4.6429e+07 friction 31.38 dilation 7.85 tension 4.7092e+07 range group 'Theta0_Undisturbed'
+
+; Theta30 | Undisturbed | GSI=100.0 D=0 sig3max=40.000 MPa
+; sigma3max basis: user override: sigma3max = 40 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'Theta30_Undisturbed'
+zone property density 2450 bulk 1.9401e+10 shear 8.9542e+09 ...
+    cohesion 3.1658e+07 friction 29.79 dilation 7.45 tension 3.1482e+07 range group 'Theta30_Undisturbed'
+
+; Theta45 | Undisturbed | GSI=100.0 D=0 sig3max=40.000 MPa
+; sigma3max basis: user override: sigma3max = 40 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'Theta45_Undisturbed'
+zone property density 2450 bulk 1.8330e+10 shear 8.4602e+09 ...
+    cohesion 3.5848e+07 friction 21.99 dilation 5.50 tension 5.6588e+07 range group 'Theta45_Undisturbed'
+
+; Theta60 | Undisturbed | GSI=100.0 D=0 sig3max=40.000 MPa
+; sigma3max basis: user override: sigma3max = 40 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'Theta60_Undisturbed'
+zone property density 2450 bulk 1.0169e+10 shear 4.6933e+09 ...
+    cohesion 2.0272e+07 friction 19.47 dilation 4.87 tension 3.2998e+07 range group 'Theta60_Undisturbed'
+
+; Theta90 | Undisturbed | GSI=100.0 D=0 sig3max=40.000 MPa
+; sigma3max basis: user override: sigma3max = 40 MPa (all derivations bypassed)
+zone cmodel assign mohr-coulomb range group 'Theta90_Undisturbed'
+zone property density 2450 bulk 2.2581e+10 shear 1.0422e+10 ...
+    cohesion 3.0216e+07 friction 38.73 dilation 9.68 tension 1.8259e+07 range group 'Theta90_Undisturbed'
